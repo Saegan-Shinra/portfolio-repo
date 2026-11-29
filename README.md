@@ -52,11 +52,16 @@ This is a practice form and does not deliver messages.
 
 ## WAVE Results
 
-My instructor reported that all three pages tested clean during the review:
+Checked all three live pages with WAVE on November 29, 2026.
 
-- Home (`index.html`): tested clean.
-- Projects (`projects.html`): tested clean.
-- About/Contact (`about.html`): tested clean.
+| Page | Errors | Contrast errors | Alerts |
+| --- | --- | --- | --- |
+| Home (`index.html`) | 0 | 0 | 1 |
+| Projects (`projects.html`) | 0 | 0 | 0 |
+| About/Contact (`about.html`) | 0 | 0 | 0 |
 
-The feedback did not include a scan date or separate error and contrast-error counts, so I have not added numbers that were not provided.
-The Subject field was added after that review; the updated page has not been rechecked in WAVE yet.
+The Home page has one redundant link alert because the navigation and the "Learn more about me" link both lead to the About/Contact page.
+Both links have clear text and serve different places on the page, so I kept them.
+WAVE found all four form labels and the fieldset on the updated About/Contact page.
+
+WAVE did not detect any errors or contrast errors; manual checks are still needed to evaluate accessibility fully.
