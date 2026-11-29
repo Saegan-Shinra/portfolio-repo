@@ -4,7 +4,14 @@ This portfolio includes my Home, Projects, and About/Contact pages.
 
 ## Accessibility Updates
 
-Describe each actual fix here using one sentence per fix.
+- I set the page language to English on all three pages so screen readers use the correct language.
+- I added a Skip to content link on each page so keyboard users can go straight to the main content.
+- I used descriptive link text and filled headings so visitors know what each link and section is for.
+- I connected each form field to a label so screen readers can identify the field.
+- I grouped the name and email fields with a fieldset and legend so their purpose is clear.
+- I added visible keyboard focus outlines so users can see which link or form control is selected.
+- I added written error messages and red borders so invalid fields are identified by more than color.
+- I added a required Subject field with its own label and error message so the form has four fields.
 
 ## Visual Design
 
@@ -18,15 +25,25 @@ across all three pages so related elements look consistent.
 
 ## Color Contrast
 
-I checked the site's text and background colors using the
-WebAIM Contrast Checker.
+The text and background pairs below all meet the 4.5:1 WCAG AA requirement for normal text.
 
-Add the color pairs, measured ratios, and AA results here.
+| Text | Background | Contrast ratio | AA |
+| --- | --- | --- | --- |
+| Body text `#243247` | White `#ffffff` | 12.95:1 | Pass |
+| Body text `#243247` | Page background `#f2f5f9` | 11.84:1 | Pass |
+| Body text `#243247` | Intro card `#fff8eb` | 12.25:1 | Pass |
+| Navy links and headings `#153e75` | White `#ffffff` | 10.62:1 | Pass |
+| Navy links and headings `#153e75` | Page background `#f2f5f9` | 9.71:1 | Pass |
+| Navy links and headings `#153e75` | Intro card `#fff8eb` | 10.05:1 | Pass |
+| White text `#ffffff` | Navy header, footer, and button `#153e75` | 10.62:1 | Pass |
+| Active navigation text `#102a43` | Amber `#f59e0b` | 6.82:1 | Pass |
+| White button text `#ffffff` | Hover background `#102a43` | 14.64:1 | Pass |
+| Error text `#a31515` | White `#ffffff` | 7.85:1 | Pass |
 
 ## Accessible Contact Form
 
-I added labels connected to each field and used a fieldset and
-legend to group the contact details.
+The form has four required fields: Name, Email, Subject, and Message.
+Each field has its own label, and a fieldset and legend group the contact details.
 
 The form uses HTML required-field and email validation, along
 with CSS borders and written messages to identify invalid fields.
@@ -35,5 +52,11 @@ This is a practice form and does not deliver messages.
 
 ## WAVE Results
 
-Add the date and verified error and contrast-error counts
-for Home, Projects, and About/Contact here.
+My instructor reported that all three pages tested clean during the review:
+
+- Home (`index.html`): tested clean.
+- Projects (`projects.html`): tested clean.
+- About/Contact (`about.html`): tested clean.
+
+The feedback did not include a scan date or separate error and contrast-error counts, so I have not added numbers that were not provided.
+The Subject field was added after that review; the updated page has not been rechecked in WAVE yet.
