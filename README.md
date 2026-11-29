@@ -1,7 +1,3 @@
-# My Portfolio
-
-This portfolio includes my Home, Projects, and About/Contact pages.
-
 ## Accessibility Updates
 
 - I set the page language to English on all three pages so screen readers use the correct language.
