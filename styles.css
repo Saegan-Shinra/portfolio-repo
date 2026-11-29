@@ -257,3 +257,12 @@ footer { padding: var(--space-3) var(--space-2); background: var(--navy); color:
 #idea-list button {
 	flex-shrink: 0;
 }
+
+/* JavaScript contact validation */
+#contact .form-error.is-visible {
+    display: block;
+}
+
+#contact [aria-invalid="true"] {
+    border: 3px solid #a31515;
+}
