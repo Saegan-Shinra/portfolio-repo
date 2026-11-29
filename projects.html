@@ -13,6 +13,7 @@
 
 	<!-- Shared stylesheet for all three pages -->
 	<link rel="stylesheet" href="styles.css">
+	<script src="projects.js" defer></script>
 </head>
 
 <body>
@@ -82,6 +83,23 @@
 				</article>
 
 			</div>
+		</section>
+
+		<section id="project-ideas" class="card">
+			<h2>Project Ideas</h2>
+			<p id="project-suggestion" aria-live="polite">Need an idea for something to build?</p>
+			<button id="suggestion-button" type="button">Show an idea</button>
+
+			<form id="idea-form">
+				<label for="idea-input">Add a project idea</label>
+				<input id="idea-input" type="text" maxlength="100"
+					placeholder="Example: A basketball score tracker"
+					aria-describedby="idea-status">
+				<button type="submit">Add idea</button>
+			</form>
+
+			<p id="idea-status" role="status">Your idea list is empty.</p>
+			<ul id="idea-list"></ul>
 		</section>
 
 	</main>
