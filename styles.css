@@ -180,3 +180,80 @@ footer { padding: var(--space-3) var(--space-2); background: var(--navy); color:
 #contact textarea:user-invalid + .form-error {
     display: block;
 }
+
+/* Project ideas */
+#project-ideas {
+	margin-top: var(--space-3);
+}
+
+#project-ideas form {
+	margin: var(--space-3) 0 var(--space-2);
+}
+
+#project-ideas label {
+	display: block;
+	margin-bottom: var(--space-1);
+}
+
+#idea-input {
+	display: block;
+	width: 100%;
+	max-width: 500px;
+	margin-bottom: var(--space-2);
+	padding: 12px;
+	border: 2px solid #53657d;
+	border-radius: 6px;
+	background: white;
+	color: var(--ink);
+	font: inherit;
+}
+
+#idea-input.typing {
+	background: #fff8eb;
+	border-color: var(--navy);
+}
+
+#project-ideas button {
+	min-height: 44px;
+	padding: var(--space-1) var(--space-2);
+	border: 2px solid var(--navy);
+	border-radius: var(--space-1);
+	background: var(--navy);
+	color: white;
+	font: inherit;
+	cursor: pointer;
+}
+
+#project-ideas button:hover {
+	background: #102a43;
+}
+
+#project-ideas button:focus-visible,
+#idea-input:focus-visible {
+	outline: 3px solid var(--navy);
+	outline-offset: 4px;
+}
+
+#idea-list {
+	list-style: none;
+	padding: 0;
+}
+
+#idea-list li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-2);
+	padding: var(--space-2);
+	background: var(--background);
+	border-radius: var(--space-1);
+}
+
+#idea-list span {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+#idea-list button {
+	flex-shrink: 0;
+}
