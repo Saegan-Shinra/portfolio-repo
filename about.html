@@ -14,6 +14,7 @@
 	<!-- Shared stylesheet for all three pages -->
 	<link rel="stylesheet" href="styles.css?v=contact-validation">
 	<script src="contact.js" defer></script>
+	<script src="github-profile.js" defer></script>
 </head>
 
 <body>
@@ -155,6 +156,12 @@
 					Visit my GitHub profile
 				</a>
 			</p>
+			<div id="github-profile">
+				<h3>GitHub Activity</h3>
+				<p id="github-status" role="status">Loading GitHub profile...</p>
+				<p id="github-details" hidden></p>
+				<button id="github-refresh" type="button">Refresh profile</button>
+			</div>
 		</section>
 
 	</main>
