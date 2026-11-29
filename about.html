@@ -117,6 +117,19 @@
     </fieldset>
 
     <div class="form-field">
+        <label for="contact-subject">Subject (required)</label>
+        <input
+            type="text"
+            id="contact-subject"
+            required
+            aria-describedby="subject-error">
+
+        <p id="subject-error" class="form-error">
+            Please enter a subject.
+        </p>
+    </div>
+
+    <div class="form-field">
         <label for="contact-message">Message (required)</label>
         <textarea
             id="contact-message"
