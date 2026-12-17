@@ -1,4 +1,5 @@
 const contactForm = document.querySelector("#contact-form");
+const contactStatus = document.querySelector("#contact-status");
 const requiredFields = contactForm.querySelectorAll("input[required], textarea[required]");
 
 const emptyMessages = {
@@ -33,6 +34,7 @@ requiredFields.forEach(function (field) {
 	});
 
 	field.addEventListener("input", function () {
+		contactStatus.textContent = "";
 		if (field.hasAttribute("aria-invalid")) {
 			validateField(field);
 		}
@@ -40,6 +42,7 @@ requiredFields.forEach(function (field) {
 });
 
 contactForm.addEventListener("submit", function (event) {
+	event.preventDefault();
 	let firstInvalidField = null;
 
 	requiredFields.forEach(function (field) {
@@ -49,7 +52,10 @@ contactForm.addEventListener("submit", function (event) {
 	});
 
 	if (firstInvalidField !== null) {
-		event.preventDefault();
+		contactStatus.textContent = "";
 		firstInvalidField.focus();
+		return;
 	}
+
+	contactStatus.textContent = "All fields passed validation. This practice form does not send messages.";
 });

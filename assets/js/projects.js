@@ -46,9 +46,10 @@ ideaForm.addEventListener("submit", function (event) {
 	removeButton.setAttribute("aria-label", "Remove " + ideaText);
 
 	removeButton.addEventListener("click", function () {
-		ideaList.removeChild(listItem);
+		listItem.remove();
 		ideaStatus.textContent = "Removed: " + ideaText;
 		if (ideaList.children.length === 0) {
+			ideaList.hidden = true;
 			ideaStatus.textContent += " Your idea list is empty.";
 		}
 		ideaInput.focus();
@@ -57,6 +58,7 @@ ideaForm.addEventListener("submit", function (event) {
 	listItem.appendChild(ideaLabel);
 	listItem.appendChild(removeButton);
 	ideaList.appendChild(listItem);
+	ideaList.hidden = false;
 
 	ideaStatus.textContent = "Added: " + ideaText;
 	ideaForm.reset();

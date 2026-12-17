@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>About &amp; Contact | My Portfolio</title>
+	<title>About &amp; Contact | Terry Bingham Jr.</title>
 
 	<!-- Google Font pairing -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,9 +12,9 @@
 		  rel="stylesheet">
 
 	<!-- Shared stylesheet for all three pages -->
-	<link rel="stylesheet" href="styles.css?v=contact-validation">
-	<script src="contact.js" defer></script>
-	<script src="github-profile.js" defer></script>
+	<link rel="stylesheet" href="assets/css/styles.css">
+	<script src="assets/js/contact.js" defer></script>
+	<script src="assets/js/github-profile.js" defer></script>
 </head>
 
 <body>
@@ -36,13 +36,14 @@
 		</nav>
 	</header>
 
-	<main id="main-content" class="page-grid">
+	<main id="main-content" tabindex="-1" class="page-grid">
 
 		<section id="about" class="card intro-card">
 			<h2>My Web Development Journey</h2>
 			<p>
-				I am learning web development because I want to understand
-				how websites are built and improve my technology skills.
+				My first IT.115 site was a single HTML page about my favorite foods and games.
+				For this portfolio, I used a shared stylesheet across three pages and
+				added JavaScript for the Project Ideas list and contact form.
 			</p>
 		</section>
 
@@ -66,7 +67,7 @@
 		</section>
 
 		<section id="skills" class="card">
-			<h2>Skills I Want to Learn</h2>
+			<h2>Skills I Practiced</h2>
 
 			<ol>
 				<li>HTML</li>
@@ -78,74 +79,75 @@
 
 		<section id="contact" class="card contact-card">
 			<h2>Contact Me</h2>
-<p id="contact-help">
-    All fields are required. This is a practice form.
-    Messages are not delivered, and a valid submission reloads this page.
-</p>
+			<p id="contact-help">
+			    All fields are required. This practice form checks your entries in the browser.
+			    Visit my GitHub profile below to see my repositories.
+			</p>
 
-<form id="contact-form" action="about.html#contact" method="get"
-      aria-describedby="contact-help">
+			<form id="contact-form" action="about.html#contact" method="get"
+			      aria-describedby="contact-help">
 
-    <fieldset>
-        <legend>Your contact details</legend>
+			    <fieldset>
+			        <legend>Your contact details</legend>
 
-        <div class="form-field">
-            <label for="contact-name">Name (required)</label>
-            <input
-                type="text"
-                id="contact-name"
-                autocomplete="name"
-                required
-                aria-describedby="name-error">
+			        <div class="form-field">
+			            <label for="contact-name">Name (required)</label>
+			            <input
+			                type="text"
+			                id="contact-name"
+			                autocomplete="name"
+			                required
+			                aria-describedby="name-error">
 
-            <p id="name-error" class="form-error" aria-live="polite">
-                Please enter your name.
-            </p>
-        </div>
+			            <p id="name-error" class="form-error" aria-live="polite">
+			                Please enter your name.
+			            </p>
+			        </div>
 
-        <div class="form-field">
-            <label for="contact-email">Email (required)</label>
-            <input
-                type="email"
-                id="contact-email"
-                autocomplete="email"
-                required
-                aria-describedby="email-error">
+			        <div class="form-field">
+			            <label for="contact-email">Email (required)</label>
+			            <input
+			                type="email"
+			                id="contact-email"
+			                autocomplete="email"
+			                required
+			                aria-describedby="email-error">
 
-            <p id="email-error" class="form-error" aria-live="polite">
-                Please enter an email address such as name@example.com.
-            </p>
-        </div>
-    </fieldset>
+			            <p id="email-error" class="form-error" aria-live="polite">
+			                Please enter an email address such as name@example.com.
+			            </p>
+			        </div>
+			    </fieldset>
 
-    <div class="form-field">
-        <label for="contact-subject">Subject (required)</label>
-        <input
-            type="text"
-            id="contact-subject"
-            required
-            aria-describedby="subject-error">
+			    <div class="form-field">
+			        <label for="contact-subject">Subject (required)</label>
+			        <input
+			            type="text"
+			            id="contact-subject"
+			            required
+			            aria-describedby="subject-error">
 
-        <p id="subject-error" class="form-error" aria-live="polite">
-            Please enter a subject.
-        </p>
-    </div>
+			        <p id="subject-error" class="form-error" aria-live="polite">
+			            Please enter a subject.
+			        </p>
+			    </div>
 
-    <div class="form-field">
-        <label for="contact-message">Message (required)</label>
-        <textarea
-            id="contact-message"
-            rows="6"
-            required
-            aria-describedby="message-error"></textarea>
+			    <div class="form-field">
+			        <label for="contact-message">Message (required)</label>
+			        <textarea
+			            id="contact-message"
+			            rows="6"
+			            required
+			            aria-describedby="message-error"></textarea>
 
-        <p id="message-error" class="form-error" aria-live="polite">
-            Please enter a message.
-        </p>
-    </div>
+			        <p id="message-error" class="form-error" aria-live="polite">
+			            Please enter a message.
+			        </p>
+			    </div>
 
-    <button type="submit">Check message</button>
-</form>
+			    <button type="submit">Check message</button>
+			    <p id="contact-status" role="status"></p>
+			</form>
 
 			<p>
 				You can find my projects and follow my progress on GitHub.
@@ -167,7 +169,7 @@
 	</main>
 
 	<footer>
-		<p>Created for my portfolio project.</p>
+		<p>Terry Bingham Jr. | Web Development Portfolio</p>
 	</footer>
 </body>
 </html>

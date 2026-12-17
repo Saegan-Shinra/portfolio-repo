@@ -1,3 +1,14 @@
+# Terry Bingham Jr. | Web Development Portfolio
+
+[View the portfolio on GitHub Pages](https://saegan-shinra.github.io/portfolio-repo/).
+
+- `index.html` introduces the portfolio and its featured work.
+- `projects.html` links to three coursework projects and includes the Project Ideas list.
+- `about.html` introduces my background and includes the practice contact form.
+- `assets/css/` contains the shared stylesheet.
+- `assets/js/` contains the scripts for project ideas, form validation, and GitHub profile activity.
+- `assets/wireframes/` contains the original planning images.
+
 ## Accessibility Updates
 
 - I set the page language to English on all three pages so screen readers use the correct language.
@@ -41,12 +52,13 @@ The text and background pairs below all meet the 4.5:1 WCAG AA requirement for n
 The form has four required fields: Name, Email, Subject, and Message.
 Each field has its own label, and a fieldset and legend group the contact details.
 
-The form uses HTML required-field and email validation, along
-with CSS borders and written messages to identify invalid fields.
+JavaScript checks all four required fields and the email format. The form shows
+written errors and moves focus to the first invalid field. Valid entries get a
+confirmation on the same page.
 
 This is a practice form and does not deliver messages.
 
-## WAVE Results
+## WAVE Results From the November Milestone
 
 Checked all three live pages with WAVE on November 29, 2026.
 

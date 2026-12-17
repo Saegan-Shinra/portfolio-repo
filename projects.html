@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Projects | My Portfolio</title>
+	<title>Projects | Terry Bingham Jr.</title>
 
 	<!-- Google Font pairing -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,8 +12,8 @@
 		  rel="stylesheet">
 
 	<!-- Shared stylesheet for all three pages -->
-	<link rel="stylesheet" href="styles.css?v=project-ideas">
-	<script src="projects.js" defer></script>
+	<link rel="stylesheet" href="assets/css/styles.css">
+	<script src="assets/js/projects.js" defer></script>
 </head>
 
 <body>
@@ -35,14 +35,14 @@
 		</nav>
 	</header>
 
-	<main id="main-content" class="project-page">
+	<main id="main-content" tabindex="-1" class="project-page">
 
 		<section class="card">
 			<h2>My Work</h2>
 
 			<p>
-				Here is one of my coursework projects, along with
-				space for projects I will add as I learn more.
+				These projects show how I went from writing basic HTML
+				to building responsive pages and evaluating web design.
 			</p>
 
 			<div class="project-grid">
@@ -58,27 +58,36 @@
 
 					<p>
 						<a href="https://saegan-shinra.github.io/semantic-html-page/">
-							View project
+							Open My Web Development Journey
 						</a>
 					</p>
 				</article>
 
 				<article class="project-card">
-					<h3>Project Two</h3>
-
+					<h3>My First Web Page</h3>
 					<p>
-						Coming soon. This space is reserved for
-						another project as I continue developing
-						my coding skills.
+						I used HTML headings, paragraphs, a numbered list,
+						and an external link to make a page about my favorite
+						foods and video games for IT.115.
+					</p>
+					<p>
+						<a href="https://github.com/Saegan-Shinra/Bingham.website.html/blob/main/index.html">
+							View My First Web Page source
+						</a>
 					</p>
 				</article>
 
 				<article class="project-card">
-					<h3>Project Three</h3>
-
+					<h3>Gestalt Website Critique</h3>
 					<p>
-						Coming soon. I will add a description and
-						a link here when this project is ready.
+						I compared Apple and ARNGREN to show how spacing,
+						grouping, and visual emphasis affect what visitors
+						notice and how easily they find information.
+					</p>
+					<p>
+						<a href="https://github.com/Saegan-Shinra/Bingham.website.html/blob/main/gestalt_website_critique_docs.docx.pdf">
+							Read the Gestalt critique (PDF)
+						</a>
 					</p>
 				</article>
 
@@ -93,19 +102,18 @@
 			<form id="idea-form">
 				<label for="idea-input">Add a project idea</label>
 				<input id="idea-input" type="text" maxlength="100"
-					placeholder="Example: A basketball score tracker"
 					aria-describedby="idea-status">
 				<button type="submit">Add idea</button>
 			</form>
 
 			<p id="idea-status" role="status">Your idea list is empty.</p>
-			<ul id="idea-list"></ul>
+			<ul id="idea-list" role="list" hidden></ul>
 		</section>
 
 	</main>
 
 	<footer>
-		<p>Created for my portfolio project.</p>
+		<p>Terry Bingham Jr. | Web Development Portfolio</p>
 	</footer>
 </body>
 </html>
