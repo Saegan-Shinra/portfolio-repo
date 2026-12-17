@@ -19,8 +19,27 @@
 - I added visible keyboard focus outlines so users can see which link or form control is selected.
 - I added written error messages and red borders so invalid fields are identified by more than color.
 - I added a required Subject field with its own label and error message so the form has four fields.
+- I made the main content focusable so the skip link moves keyboard focus past the navigation.
+- I added descriptive project link text and identified the critique link as a PDF.
+- I hid the Project Ideas list until it contains an entry and exposed its list semantics when visible. Adding or removing an idea returns focus to the input, and a live status announces the change.
+- I let idea text wrap and the Remove button move to its own row when the layout is narrow.
+- I connected each validation message to its input with `aria-describedby`, set `aria-invalid` when a field fails validation, and moved focus to the first invalid field after submission. A live status confirms when all fields pass.
+
+## Responsive Layout
+
+- Below 700 px, the navigation and cards stack.
+- At 700 px, the navigation switches to a row and the content grids use two columns.
+- At 1050 px, Projects uses three columns and the page grid changes to an unequal two-column layout.
+
+I tested all three deployed pages at 320 px and 1200 px using Chrome DevTools
+viewport emulation and checked widths on either side of both breakpoints.
+The pages fit their viewports without horizontal scrolling at the tested widths.
 
 ## Visual Design
+
+I use Montserrat for headings and Open Sans for body text and controls across
+all three pages. The shared stylesheet uses navy for headers, links, and buttons,
+amber for accents, and light backgrounds for content.
 
 ### Proximity
 I keep each project's heading, description, and link together
@@ -47,6 +66,12 @@ The text and background pairs below all meet the 4.5:1 WCAG AA requirement for n
 | White button text `#ffffff` | Hover background `#102a43` | 14.64:1 | Pass |
 | Error text `#a31515` | White `#ffffff` | 7.85:1 | Pass |
 
+## JavaScript Interactions
+
+The Projects page uses `querySelector` and `addEventListener` to change the
+visible suggestion and to add or remove items in the DOM. I used Tab to
+navigate and Enter or Space to activate the controls at 320 px and 1200 px.
+
 ## Accessible Contact Form
 
 The form has four required fields: Name, Email, Subject, and Message.
@@ -56,20 +81,20 @@ JavaScript checks all four required fields and the email format. The form shows
 written errors and moves focus to the first invalid field. Valid entries get a
 confirmation on the same page.
 
-This is a practice form and does not deliver messages.
+I tested an empty submission, an invalid email, and valid entries using the
+keyboard at 320 px and 1200 px. This is a practice form and does not deliver
+messages.
 
-## WAVE Results From the November Milestone
+## WAVE Results
 
-Checked all three live pages with WAVE on November 29, 2026.
+Checked the deployed pages on December 16, 2026.
 
 | Page | Errors | Contrast errors | Alerts |
 | --- | --- | --- | --- |
-| Home (`index.html`) | 0 | 0 | 1 |
-| Projects (`projects.html`) | 0 | 0 | 0 |
-| About/Contact (`about.html`) | 0 | 0 | 0 |
+| [Home](https://wave.webaim.org/report#/https://saegan-shinra.github.io/portfolio-repo/) | 0 | 0 | 1 |
+| [Projects](https://wave.webaim.org/report#/https://saegan-shinra.github.io/portfolio-repo/projects.html) | 0 | 0 | 1 |
+| [About & Contact](https://wave.webaim.org/report#/https://saegan-shinra.github.io/portfolio-repo/about.html) | 0 | 0 | 0 |
 
-The Home page has one redundant link alert because the navigation and the "Learn more about me" link both lead to the About/Contact page.
-Both links have clear text and serve different places on the page, so I kept them.
-WAVE found all four form labels and the fieldset on the updated About/Contact page.
-
-WAVE did not detect any errors or contrast errors; manual checks are still needed to evaluate accessibility fully.
+WAVE flagged the Home page’s second link to About & Contact and the Projects
+page’s link to a PDF. The Home link is available within the introduction, and
+the Projects link identifies the PDF in its text.
